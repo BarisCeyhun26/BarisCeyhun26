@@ -27,8 +27,8 @@ You can click the Preview link to take a look at your changes.
 ### 📫 How to Reach Me
 
 - 📧 Email: barisceyhunn1@outlook.com
-- 💼 LinkedIn: www.linkedin.com/in/barış-ceyhun-6446b2305
-- 🌐 Personal Website: https://barisceyhun26.github.io/profile-site/
+- 💼 LinkedIn: www.linkedin.com/in/barisceyhun
+- 🌐 Personal Website: https://barisceyhun26.github.io/portfolio-site/
 
 ---
 

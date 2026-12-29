@@ -9,7 +9,7 @@ I study computer engineering at Karabük University.
 
 <table>
 <tr>
-<td width="420" valign="top"><b>Projects</b><br>A taxi data warehouse, a repository analyzer and a local assistant.<br><a href="#projects">See the projects</a></td>
+<td width="420" valign="top"><b>Projects</b><br>A taxi data warehouse, a repository analyzer and a research tool.<br><a href="#projects">See the projects</a></td>
 <td width="420" valign="top"><b>Open source</b><br>Fixes for dbt, Spark, Airflow and SQL tools.<br><a href="#open-source">See the pull requests</a></td>
 </tr>
 </table>
@@ -18,7 +18,8 @@ I study computer engineering at Karabük University.
 
 - **[mobility-analytics-warehouse](https://github.com/BarisCeyhun26/mobility-analytics-warehouse)** loads 7 million NYC taxi trips into DuckDB. Each month is loaded exactly once, and the results are exported as CSV.
 - **[repo-analyzer-lite](https://github.com/BarisCeyhun26/repo-analyzer-lite)** summarizes a local repository as JSON without opening or changing its files.
-- **[microsoft-rag](https://github.com/BarisCeyhun26/microsoft-rag)** answers questions from Turkish home appliance manuals. Search and the language model both run locally.
+- **[Research-bot](https://github.com/BarisCeyhun26/Research-bot)** searches the web for a question, writes a summary with a language model and stores it in PostgreSQL. It has a Go backend and a Next.js frontend.
+- **[data-communication-project](https://github.com/BarisCeyhun26/data-communication-project)** sends messages over sockets, corrupts them on the way and shows whether parity, CRC, Hamming code or a checksum catches the error.
 
 ## Open source
 

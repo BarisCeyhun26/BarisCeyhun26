@@ -18,7 +18,7 @@
 
 - [**mobility-analytics-warehouse**](https://github.com/BarisCeyhun26/mobility-analytics-warehouse): Loads NYC Yellow Taxi trip data into DuckDB, checks its quality and exports SQL marts to CSV.
 - [**repo-analyzer-lite**](https://github.com/BarisCeyhun26/repo-analyzer-lite): A read-only command line tool that summarizes a local repository as JSON.
-- [**bookstore-app**](https://github.com/BarisCeyhun26/bookstore-app): An online bookstore built with Quarkus, PostgreSQL and Next.js during my internship.
+- [**microsoft-rag**](https://github.com/BarisCeyhun26/microsoft-rag): A local assistant that answers questions from Turkish home appliance manuals, using embeddings, SQLite and Phi-3.5.
 
 ### Open-source contributions
 

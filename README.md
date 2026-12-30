@@ -28,6 +28,7 @@ I study computer engineering at Karabük University.
 | [dbt-plan](https://github.com/PresentJay/dbt-plan) | Isolate the dbt tests from local settings ([#424](https://github.com/PresentJay/dbt-plan/pull/424)) | Merged |
 | [dbt-metabase](https://github.com/gouline/dbt-metabase) | Find every table in comma-separated `FROM` lists ([#428](https://github.com/gouline/dbt-metabase/pull/428)) | Merged |
 | [fastavro](https://github.com/fastavro/fastavro) | Accept the same `float` and `double` defaults in both schema forms ([#976](https://github.com/fastavro/fastavro/pull/976)) | Merged |
+| [paracelsus](https://github.com/tedivm/paracelsus) | Keep Mermaid diagrams valid when comments contain quotes ([#70](https://github.com/tedivm/paracelsus/pull/70)) | Merged |
 | [Dex](https://github.com/exmergo/dex) | Render schedules as Airflow DAGs with Cosmos ([#2107](https://github.com/exmergo/dex/pull/2107))<br>Estimate monthly Dagster+ credits ([#2106](https://github.com/exmergo/dex/pull/2106)) | In review |
 | [chispa](https://github.com/MrPowers/chispa) | Match rows with close nested floats in any row order ([#213](https://github.com/MrPowers/chispa/pull/213)) | In review |
 | [sparkdantic](https://github.com/mitchelllisle/sparkdantic) | Keep decimal precision in nested types ([#909](https://github.com/mitchelllisle/sparkdantic/pull/909)) | In review |

@@ -25,7 +25,7 @@ I study computer engineering at Karabük University.
 
 | Project | Change | Status |
 | --- | --- | --- |
-| [dbt-plan](https://github.com/PresentJay/dbt-plan) | Isolate the dbt tests from local settings ([#424](https://github.com/PresentJay/dbt-plan/pull/424)) | Merged |
+| [dbt-plan](https://github.com/PresentJay/dbt-plan) | Isolate the dbt tests from local settings ([#424](https://github.com/PresentJay/dbt-plan/pull/424))<br>Test SQL column extraction with rewritten queries ([#427](https://github.com/PresentJay/dbt-plan/pull/427)) | Merged |
 | [dbt-metabase](https://github.com/gouline/dbt-metabase) | Find every table in comma-separated `FROM` lists ([#428](https://github.com/gouline/dbt-metabase/pull/428)) | Merged |
 | [fastavro](https://github.com/fastavro/fastavro) | Accept the same `float` and `double` defaults in both schema forms ([#976](https://github.com/fastavro/fastavro/pull/976)) | Merged |
 | [paracelsus](https://github.com/tedivm/paracelsus) | Keep Mermaid diagrams valid when comments contain quotes ([#70](https://github.com/tedivm/paracelsus/pull/70)) | Merged |

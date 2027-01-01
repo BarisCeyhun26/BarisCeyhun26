@@ -30,7 +30,8 @@ I study computer engineering at Karabük University.
 | [fastavro](https://github.com/fastavro/fastavro) | Accept the same `float` and `double` defaults in both schema forms ([#976](https://github.com/fastavro/fastavro/pull/976)) | Merged |
 | [paracelsus](https://github.com/tedivm/paracelsus) | Keep Mermaid diagrams valid when comments contain quotes ([#70](https://github.com/tedivm/paracelsus/pull/70)) | Merged |
 | [dbterd](https://github.com/datnguye/dbterd) | Select exposures with uppercase letters in their names ([#191](https://github.com/datnguye/dbterd/pull/191)) | Merged |
-| [Dex](https://github.com/exmergo/dex) | Render schedules as Airflow DAGs with Cosmos ([#2107](https://github.com/exmergo/dex/pull/2107))<br>Estimate monthly Dagster+ credits ([#2106](https://github.com/exmergo/dex/pull/2106)) | In review |
+| [Dex](https://github.com/exmergo/dex) | Estimate monthly Dagster+ credits ([#2106](https://github.com/exmergo/dex/pull/2106)) | Merged |
+| [Dex](https://github.com/exmergo/dex) | Render schedules as Airflow DAGs with Cosmos ([#2107](https://github.com/exmergo/dex/pull/2107)) | In review |
 | [chispa](https://github.com/MrPowers/chispa) | Match rows with close nested floats in any row order ([#213](https://github.com/MrPowers/chispa/pull/213)) | In review |
 | [sparkdantic](https://github.com/mitchelllisle/sparkdantic) | Keep decimal precision in nested types ([#909](https://github.com/mitchelllisle/sparkdantic/pull/909)) | In review |
 | [SQLLineage](https://github.com/reata/sqllineage) | Find the right source columns in `MERGE` ([#927](https://github.com/reata/sqllineage/pull/927)) | In review |
